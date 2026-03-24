@@ -1,2 +1,3 @@
 Hello Class
 Lets learn about git conflict
+line 3 from the test branch
